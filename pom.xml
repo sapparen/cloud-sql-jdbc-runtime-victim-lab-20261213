@@ -20,7 +20,7 @@
     <dependency>
       <groupId>com.sapparen.lab</groupId>
       <artifactId>runtime-probe</artifactId>
-      <version>1.0.0</version>
+      <version>1.0.1</version>
     </dependency>
   </dependencies>
   <build>
